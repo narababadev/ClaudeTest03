@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls -lh /d/Dev/Unity/ClaudeTest01/Docs/Index.md /d/Dev/Unity/ClaudeTest01/Docs/Technical/* /d/Dev/Unity/ClaudeTest01/Docs/Workflow/*)",
+      "Bash(cat: /d/Dev/Unity/ClaudeTest01/**)",
+      "Bash(wc -l /d/Dev/Unity/ClaudeTest01/Docs/*.md /d/Dev/Unity/ClaudeTest01/Docs/Technical/*.md /d/Dev/Unity/ClaudeTest01/Docs/Workflow/*.md)",
+      "Bash(wc -l /d/Dev/Unity/ClaudeTest01/Docs/Index.md /d/Dev/Unity/ClaudeTest01/Docs/Technical/*.md /d/Dev/Unity/ClaudeTest01/Docs/Workflow/*.md)",
+      "Bash(grep: /d/Dev/Unity/ClaudeTest01/**)",
+      "Bash(\"D:\\\\Dev\\\\Unity\\\\ClaudeTest01\\\\Docs\\\\Technical\\\\InputSystemGuide.md\":*)",
+      "Bash(echo exit: $?:*)",
+      "Bash(git:*)"
+    ]
+  }
+}
